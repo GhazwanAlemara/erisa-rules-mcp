@@ -10,10 +10,12 @@
 ## Quickstart
 
 ```bash
-PYTHONPATH=src python -m erisa_rules_mcp.cli demo
-PYTHONPATH=src python -m erisa_rules_mcp.cli form8881 --employees 25 --nhce 18 --startup-costs 5000 --contrib 1000
-PYTHONPATH=src python -m erisa_rules_mcp.cli state-ira --state IL --employees 12
-PYTHONPATH=src python -m erisa_rules_mcp.cli roth-catchup --age 56 --prior-fica 162000 --pretax-catchup 5000
+pip install https://github.com/GhazwanAlemara/erisa-rules-mcp/releases/download/v1.0.0/erisa_rules_mcp-1.0.0-py3-none-any.whl
+erisa-rules-mcp demo
+erisa-rules-mcp form8881 --employees 25 --nhce 18 --startup-costs 5000 --contrib 1000
+erisa-rules-mcp state-ira --state IL --employees 12
+erisa-rules-mcp roth-catchup --age 56 --prior-fica 162000 --pretax-catchup 5000
+# Or run from source:
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
 
