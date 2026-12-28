@@ -1,0 +1,15 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schema/mcp.json",
+  "mcpServers": {
+    "erisa-rules-local": {
+      "command": "python",
+      "args": ["-m", "erisa_rules_mcp.cli", "mcp-stdio"],
+      "description": "Local zero-PII deterministic IRS Form 8881, SECURE 2.0 Roth Catch-Up & 15-State Auto-IRA MCP server (Apache-2.0)"
+    },
+    "erisaledger-cloud": {
+      "type": "streamableHttp",
+      "url": "https://erisaledger.com/api/mcp",
+      "description": "Hosted ErisaLedger CPA & TPA Compliance Platform (https://erisaledger.com)"
+    }
+  }
+}
